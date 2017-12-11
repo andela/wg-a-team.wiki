@@ -40,13 +40,17 @@ Let's setup the pootle server to start on our translations.
 
 
 ## 7. Create a project
-- By now you have logged and viewed most of the pootle functionality.
+- By now you have logged in and viewed most of the pootle functionality.
 
-- Follow this guide to add your django application to the pootle server for translations
-- `http://docs.translatehouse.org/projects/pootle/en/stable-2.8.x/server/project_setup.html`
+- Follow this guide to add your django application to the pootle server for translations - [Guide](http://docs.translatehouse.org/projects/pootle/en/stable-2.8.x/server/project_setup.html)
 
 
-- At the point of setting the project settings/details - ensure that your pootle setup has the very same entry options as the ones in the provided documentation. if they aren't consider installing again making sure you have installed the right pootle (2.8) version.
+
+- At the point of setting the project settings/details - ensure that your Pootle setup has the very same entry options as the ones in the provided documentation. if they aren't consider installing again making sure you have installed the right Pootle (2.8) version.
+
+Below is an example of some of the entries to make...
+***
+
 
 - File type => Gettext PO
 - project Tree style => Django style
@@ -54,13 +58,13 @@ Let's setup the pootle server to start on our translations.
 - the rest of the settings are probably just fine
 
 
-- Update thr pootle stores using `{ pootle update_stores --project=project-name }`
+- Update the Pootle stores using `pootle update_stores --project=project-name`
 
-- To update pootle trasnlations in the database `{ pootle update_stores --project=my-project --language=templates }`
+- To update Pootle translations in the database `pootle update_stores --project=my-project --language=templates`
 
 ## Yendex
 
-- At this point I would advise to add Machine Translations like using google translate or yandex translate. Note that yandex is completely free to use unlike google and can get it's api key from `https://tech.yandex.com/keys/get/?service=trnsl`
+- At this point I would advise to add Machine Translations like using google translate or yandex translate. Note that yendex is completely free to use unlike google and can get it's api key from `https://tech.yandex.com/keys/get/?service=trnsl`
 
-- From the pootle main dashboard page, select the application and go on to select the language and then select continue translation.
-    After translating, to sync your files  run `{ pootle fs sync project_name }`
+- From the Pootle main dashboard page, select the application and go on to select the language and then select continue translation.
+    After translating, to sync your files  run `pootle fs sync project_name`
