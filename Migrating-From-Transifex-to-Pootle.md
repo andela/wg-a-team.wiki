@@ -34,7 +34,7 @@ Let's setup the pootle server to start on our translations.
 - verify the user to start accessing the server using - `{ pootle verify_user admin }` 
 
 ## 6. Run The server
-    - Start and run the pootle server using this command - `{ pootle runserver --insecure }`
+- Start and run the pootle server using this command - { pootle runserver --insecure }
 
 - For more Info Follow - [Link](http://docs.translatehouse.org/projects/pootle/en/stable-2.8.x/server/installation.html#installation)
 
