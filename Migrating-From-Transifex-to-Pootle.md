@@ -18,23 +18,23 @@ Let's setup the pootle server to start on our translations.
 - https://medium.com/@petehouston/install-and-config-redis-on-mac-os-x-via-homebrew-eb8df9a4f298
 
 ## 2. Create a directory `{mkdir pootle}` ## where we will setup our virtual env
-- setup the virtual env and activate it `{ pootle supports python version = 2.* }`
-- Install pootle with all its dependencies using `{ pip install --process-dependency-links Pootle }`
-- Innitialize pootle to create a config file using `{ pootle init }`
+- setup the virtual env and activate it `pootle supports python version = 2.*`
+- Install pootle with all its dependencies using `pip install --process-dependency-links Pootle`
+- Innitialize pootle to create a config file using `pootle init`
 
 ## 3. Run an RQ Worker
- -  In a different terminal using the same virtual env, run an rq worker `{ pootle rqworker & }`
+ -  In a different terminal using the same virtual env, run an rq worker `pootle rqworker &`
 
 ##  4. Populate the Pootle Db
-- `{ pootle migrate }`
-- `{ pootle initdb }` - this takes some time to innitialise the database
+- `pootle migrate`
+- `pootle initdb` - this takes some time to innitialise the database
 
 ## 5. Create a super user
-- create a superuser to manage the pootle server using - `{ pootle createsuperuser }`
-- verify the user to start accessing the server using - `{ pootle verify_user admin }` 
+- create a superuser to manage the pootle server using - `pootle createsuperuser`
+- verify the user to start accessing the server using - `pootle verify_user admin` 
 
 ## 6. Run The server
-- Start and run the pootle server using this command - { pootle runserver --insecure }
+- Start and run the pootle server using this command - pootle runserver --insecure
 
 - For more Info Follow - [Link](http://docs.translatehouse.org/projects/pootle/en/stable-2.8.x/server/installation.html#installation)
 
@@ -54,7 +54,7 @@ Below is an example of some of the entries to make...
 
 - File type => Gettext PO
 - project Tree style => Django style
-- path/url => ~/Users/code/wger `{point to your django project }`
+- path/url => ~/Users/code/wger `point to your django project`
 - the rest of the settings are probably just fine
 
 
